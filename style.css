@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+  width: 500px;
+}
+.radio-control {
+  margin: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.game-board {
+  display: grid;
+  margin-top: 20px;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+}
+.cell {
+  background-color: #fff;
+  border: 1px solid #000;
+  display: flex;
+  font-size: 36px;
+  cursor: pointer;
+}
